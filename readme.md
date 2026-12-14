@@ -82,6 +82,7 @@ Improving the quality, accuracy, and reproducibility of clinical study reporting
 ### Format, Render, and Export
 - 📦 [{xportr} create CDISC compliant xpt files](https://atorus-research.github.io/xportr/)
 - 📦 [{r2rtf} production-ready tables and figures in RTF format](https://merck.github.io/r2rtf/index.html)  
+- 📦 [cdisc-xpt-lint](https://github.com/alcovra/cdisc-xpt-lint) - MIT CLI, VS Code / Posit Positron extension, and [zero-upload browser inspector](https://www.alcovra.com/tools/dataset-inspector) for binary SAS V5 `.xpt` decoding and FDA 8/40/200-byte limits across `.xpt` and CDISC Dataset-JSON.
 
 ## Community
 
